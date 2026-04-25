@@ -49,44 +49,6 @@ export class PatientRegistrationPage extends BasePage {
     await this.navigateTo(process.env.BASE_URL) ;
   }
 
-  
-  //   async fillRegistrationForm(patientData: {
-  //   firstName: string;
-  //   lastName: string;
-  //   email: string;
-  //   phone: string;
-  //   dob: string;
-  //   gender: string;
-  //   organizationName: string;
-  //   title: string;
-  //   password: string;
-  //   confirmPassword: string;
-  // }) {
-  //   await this.selectFromDropdown(this.organizationNameInput, patientData.organizationName);
-  //   await this.selectFromDropdown(this.titleSelect, patientData.title);
-  //   await this.fillInput(this.firstNameInput, patientData.firstName);
-  //   await this.fillInput(this.lastNameInput, patientData.lastName);
-  //   await this.fillInput(this.emailInput, patientData.email);
-  //   await this.fillInput(this.phoneInput, patientData.phone);
-  //   await this.next.click();
-  // //  await this.selectFromDropdown(this.genderSelect, patientData.gender);
-  //    await this.genderSelect.click();
-  //   //  const genderOption = this.page.locator(`text=${patientData.gender}`).first();
-  //   //  await genderOption.waitFor();
-  //   //  await genderOption.click(); 
-
-  //   await this.selectFromDropdown(this.day, patientData.dob.split('/')[0]);
-  //   await this.selectFromDropdown(this.month, patientData.dob.split('/')[1]);
-  //   await this.selectFromDropdown(this.year, patientData.dob.split('/')[2]);
-    
-  //   await this.passwordInput.click();
-  //   await this.fillInput(this.passwordInput, patientData.password);
-  //   await this.confirmPasswordInput.click();
-  //   await this.fillInput(this.confirmPasswordInput, patientData.confirmPassword);
-  //   await this.checkbox.check();
-    
-  // }
-
   async organisationInput( organizationName: string){
     await this.selectFromDropdown(this.organizationNameInput, organizationName);
   }
