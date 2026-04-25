@@ -1,0 +1,127 @@
+{
+  "validPatients": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "phone": "+44 7911 123456",
+      "dob": "15/05/1990",
+      "gender": "Male",
+      "organizationName": "Ilan Lieberman ",
+      "title": "Dr",
+      "password": "SecurePass123!",
+      "confirmPassword": "SecurePass123!"
+    },
+    {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@example.com",
+      "phone": "+44 7922 234567",
+      "dob": "20/08/1985",
+      "gender": "Female",
+      "organizationName": "Wayne Kampers",
+      "title": "Ms",
+      "password": "SecurePass456!",
+      "confirmPassword": "SecurePass456!"
+    },
+    {
+      "firstName": "Robert",
+      "lastName": "Johnson",
+      "email": "robert.j@example.com",
+      "phone": "+44 7933 345678",
+      "dob": "10/12/1992",
+      "gender": "Male",
+      "organizationName": "Tatton Ward",
+      "title": "Nurse",
+      "password": "SecurePass789!",
+      "confirmPassword": "SecurePass789!"
+    }
+  ],
+  "invalidEmails": [
+    "invalid.email",
+    "@example.com",
+    "test@",
+    "test @example.com",
+    "test@.com",
+    "test@example",
+    "test..doe@example.com"
+  ],
+  "invalidPhones": [
+    "123",
+    "abc",
+    "!@#$",
+    "12345",
+    "phone123",
+    "+441234",
+    ""
+  ],
+  "boundaryTestCases": [
+    {
+      "firstName": "A",
+      "lastName": "B",
+      "email": "a@example.com",
+      "phone": "+44 7911 111111",
+      "dob": "01/jan/1990",
+      "gender": "Male",
+      "organizationName": "Pain Management Wales",
+      "title": "Mr",
+      "password": "Pass123!",
+      "confirmPassword": "Pass123!",
+      "testName": "Minimum character length"
+    },
+    {
+      "firstName": "Christopher Alexander Montgomery James",
+      "lastName": "Von Braun-Mueller-Anderson-Smith",
+      "email": "verylongemailaddress.withmanydots.and.numbers123@subdomain.example.co.uk",
+      "phone": "+44 7911 123456",
+      "dob": "31/12/1990",
+      "gender": "Female",
+      "organizationName": "Dr Naresh Rajasekar's Pain Clinic",
+      "title": "Prof",
+      "password": "LongPassword123!",
+      "confirmPassword": "LongPassword123!",
+      "testName": "Maximum character length"
+    }
+  ],
+  "specialCharacterCases": [
+    {
+      "firstName": "O'Brien",
+      "lastName": "McConnell",
+      "email": "obrien@example.com",
+      "phone": "+44 7911 111111",
+      "dob": "01/01/1990",
+      "gender": "Male",
+      "organizationName": "PenTest Clinic",
+      "title": "Mr",
+      "password": "Pass123!",
+      "confirmPassword": "Pass123!",
+      "testName": "Apostrophe in name"
+    },
+    {
+      "firstName": "José",
+      "lastName": "María",
+      "email": "jose@example.com",
+      "phone": "+44 7911 222222",
+      "dob": "02/02/1991",
+      "gender": "Male",
+      "organizationName": "Harley Street Specialist Hospital",
+      "title": "Dr",
+      "password": "Pass123!",
+      "confirmPassword": "Pass123!",
+      "testName": "Accented characters"
+    },
+    {
+      "firstName": "Jean-Pierre",
+      "lastName": "Müller-Schmidt",
+      "email": "jean@example.com",
+      "phone": "+44 7911 333333",
+      "dob": "03/03/1992",
+      "gender": "Male",
+      "organizationName": "Xenhealth Demo",
+      "title": "Prof",
+      "password": "Pass123!",
+      "confirmPassword": "Pass123!",
+      "testName": "Hyphens and umlauts"
+    }
+  ]
+}
